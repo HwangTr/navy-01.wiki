@@ -15,10 +15,12 @@ You need to make to new file of News in the proper Category folder.
 You can add ur Image Files(*like jpg, png*) like **cardnews-Name.image** file.  
 
 And write what you want in **cardnews-Name.html** 
+
+Then CardNews upload is done.
 ***
 
 # 2. Structure
-
+>*This program's Structure is very simple*
 ***
 
 # 3. Used Language and Modules
