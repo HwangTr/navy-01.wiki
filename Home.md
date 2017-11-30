@@ -1,1 +1,4 @@
-Welcome to the navy-01 wiki!
+>*This is Wiki of navy-01 CardNews Tool.*
+
+* If you want to about design of this program or approve this program,   
+please look our **Developer Manual**.
