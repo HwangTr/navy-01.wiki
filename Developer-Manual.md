@@ -22,3 +22,8 @@ And write what you want in **cardnews-Name.html**
 ***
 
 # 3. Used Language and Modules
+
+>*This Program's Code composed of 3 web languages*
+* 41% of CSS
+* 55% of html
+* 4% of JS(Java Script)
