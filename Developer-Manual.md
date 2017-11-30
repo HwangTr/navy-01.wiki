@@ -15,4 +15,10 @@ You can add ur Image Files(*like jpg, png*) **CardNews-Image** file.
 
 And write what u want in **CardNews.html**
 
+***
 
+# 2. Structure
+
+***
+
+# 3. Used Language and Modules
