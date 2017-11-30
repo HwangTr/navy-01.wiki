@@ -1,5 +1,3 @@
-**Developer Manual**
-===
 >*#Structure and how to use this program*
 
 ***
