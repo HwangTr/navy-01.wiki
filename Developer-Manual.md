@@ -33,10 +33,12 @@ Web- |CardNews - html: frame
 # 3. Used Language and Modules
 
 >*This Program's Code composed of 3 web languages*
-* 55% of CSS
-* 41% of HTML
-* 4% of JS(Java Script)
+* 55% of **CSS**  
+  is used to design the web.
+  
+* 41% of **HTML**  
+  is used to construct frame of web  
 
-CSS is used to design the web.  
-HTML is used to construct frame of web.  
-JS is used to implement SNS sharing utility.
+* 4% of **JS(Java Script)**
+  is used to implement SNS sharing utility.
+ 
