@@ -39,6 +39,6 @@ Web- |CardNews - html: frame
 * 41% of **HTML**  
   is used to construct frame of web  
 
-* 4% of **JS(Java Script)**
+* 4% of **JS(Java Script)**  
   is used to implement SNS sharing utility.
  
