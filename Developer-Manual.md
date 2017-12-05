@@ -22,10 +22,21 @@ Then CardNews upload is done.
 # 2. Structure
 >*This program's Structure is very simple*
 ***
+~~~
+     |Main - html: index
+     |     \ CSS : design
+Web- |CardNews - html: frame
+     |         \ html.image : news
+     |JS: SNS sharing
+~~~
 
 # 3. Used Language and Modules
 
 >*This Program's Code composed of 3 web languages*
 * 55% of CSS
-* 41% of html
+* 41% of HTML
 * 4% of JS(Java Script)
+
+CSS is used to design the web.  
+HTML is used to construct frame of web.  
+JS is used to implement SNS sharing utility.
