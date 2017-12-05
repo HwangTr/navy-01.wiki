@@ -24,7 +24,7 @@ Then CardNews upload is done.
 ***
 ~~~
      |Main - html: index
-     |     \ CSS : design
+     |ASSETS - CSS : design
 Web- |CardNews - html: frame
      |         \ html.image : news
      |JS: SNS sharing
