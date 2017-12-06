@@ -11,7 +11,7 @@ if you want to add a News to this web, You need to Add it to the code of **CardN
 
 You need to make to new file of News in the proper Category folder.  
 *(you can make new category too)*  
-![newsfile](navy-01/images/news.png)  
+![newsfile](https://github.com/HwangTr/navy-01/blob/master/images/news.png)  
 You can add your Image Files(*like jpg, png*) like **cardnews-Name.image** file.  
 
 And write what you want in **cardnews-Name.html** 
