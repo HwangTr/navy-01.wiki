@@ -23,11 +23,22 @@ Then CardNews upload is done.
 >*This program's Structure is very simple*
 ***
 ~~~
-     |Main - html: index
-     |ASSETS - CSS : design
-Web- |CardNews - html: frame
-     |         \ html.image : news
-     |JS: SNS sharing
+   _ _ _ _assets - sass: css, design
+   |             |_ fonts
+WEB|             |_ Java Script:util
+   |
+   |- - - -cardnews - main.css: Main Design of CardNews
+   |               |
+   |               |_ category folders - HTML: news frame and additional texts
+   |                                   \ image: CardNews files
+   |         
+   |- - - - category: HTML, construct category and it's banner
+   |
+   |
+   |
+   |- - - - images: sotrage of images for web design web and cardnews banner 
+   |
+   |- - - -main: HTML, main frame of web
 ~~~
 
 # 3. Used Language and Modules
