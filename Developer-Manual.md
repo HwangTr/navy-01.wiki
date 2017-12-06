@@ -10,9 +10,9 @@
 if you want to add a News to this web, You need to Add it to the code of **CardNews** folder.  
 
 You need to make to new file of News in the proper Category folder.  
-*(you can make new category too)*
-
-You can add ur Image Files(*like jpg, png*) like **cardnews-Name.image** file.  
+*(you can make new category too)*  
+![newsfile](navy-01/images/news.png)  
+You can add your Image Files(*like jpg, png*) like **cardnews-Name.image** file.  
 
 And write what you want in **cardnews-Name.html** 
 
@@ -34,9 +34,6 @@ WEB|             |_ Java Script:util
    |         
    |- - - - category: HTML, construct category and it's banner
    |
-   |
-   |
-   |- - - - images: sotrage of images for web design web and cardnews banner 
    |
    |- - - -main: HTML, main frame of web
 ~~~
