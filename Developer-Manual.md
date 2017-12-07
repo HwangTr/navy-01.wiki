@@ -1,4 +1,4 @@
->*#Structure and how to use this program*
+>*Structure and how to use this program*
 
 ***
 
